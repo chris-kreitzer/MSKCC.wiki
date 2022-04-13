@@ -19,5 +19,6 @@ code (e.g. File1R, File1A, etc.) first provided to snp-pileup function (either n
 - look at logOR plot (if dots are not on the lines, the fit might be faulty); the lines follow expected copy number alterations given different purity estimates
 - **balanced regions**: logOR ~ 0
 - **IMbalanced regions**: logOR +/- 2  
+- [HYPERSegmentation](https://github.com/mskcc/facets/issues/146#issue-522968810) an example -- increase cval if this is the case
 
 
