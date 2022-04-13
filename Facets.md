@@ -12,3 +12,6 @@ ref allele, alt allele, errors (neither ref nor alt) and deletions in that posit
 - **NOTE**: The hashmark (#) is the number in position of the file in the sequence of bam files given to the pileup
 code (e.g. File1R, File1A, etc.) first provided to snp-pileup function (either normal or tumor bam)
 
+#### snp-pileup example:   
+snp-pileup -g -q15 -Q20 -P100 -r25,0 [vcf-file](see above) [output-file](name of output) **normal.bam** **tumor.bam**
+
